@@ -7,3 +7,4 @@ __pycache__/
 runs/*/
 !runs/*.csv
 !runs/*.png
+Dataset/
