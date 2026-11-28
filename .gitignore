@@ -3,3 +3,8 @@ data/
 runs/
 .ipynb_checkpoints/
 __pycache__/
+
+!runs/
+runs/*/
+!runs/*.csv
+!runs/*.png
