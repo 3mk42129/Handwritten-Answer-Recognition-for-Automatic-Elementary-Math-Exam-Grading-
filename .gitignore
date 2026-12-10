@@ -1,10 +1,16 @@
-data/
+/data/
 runs/
 .ipynb_checkpoints/
 __pycache__/
+*.egg-info/
 
 !runs/
 runs/*/
 !runs/*.csv
 !runs/*.png
 Dataset/
+dataset/
+docs/
+
+CLAUDE.md   
+.DS_Store
