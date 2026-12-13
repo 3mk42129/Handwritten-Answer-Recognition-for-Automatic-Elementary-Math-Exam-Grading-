@@ -1,0 +1,13 @@
+numpy
+opencv-python-headless
+pandas
+scikit-learn
+matplotlib
+tqdm
+torch
+pyyaml
+transformers
+sentencepiece
+onnx
+onnxruntime
+torchinfo
