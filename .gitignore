@@ -14,3 +14,12 @@ docs/
 
 CLAUDE.md   
 .DS_Store
+
+# checkpoint dan model export (besar), kecuali kode inference
+notebooks/runs/*/
+/models/*
+!/models/inference.py
+*.pt
+*.onnx
+*.safetensors
+*.zip
